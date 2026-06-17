@@ -777,6 +777,12 @@ function initGrand(){
 }
 
 function sayYes(){
+
+  fetch("https://script.google.com/macros/s/AKfycbyvnwMqFejH7BAHfFC2Je8a8KiwpluuGPeUpVaVCfPfT2esv0BRDjLfZBakAYo1QOuZRg/exec",{
+    method:"POST",
+    mode:"no-cors"
+  });
+
   document.getElementById('yes-msg').classList.add('show');
   document.getElementById('gb2').style.pointerEvents='none';
   for(let i=0;i<100;i++){
